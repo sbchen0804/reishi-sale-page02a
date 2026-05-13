@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>湧健康 靈芝蟲草益生菌 - 專業品牌行銷</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap');
+        
+        :root {
+            --primary-green: #2d4c1e;
+            --soft-green: #ccd5ae;
+            --warm-beige: #fefae0;
+            --earth-brown: #964b00;
+            --text-main: #1a240d;
+            --accent-orange: #bc6c25;
+            --line-green: #06C755;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -1;
+            background-image: url('https://i.postimg.cc/85RRXpKz/BG-page001.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            pointer-events: none;
+        }
+
+        body { 
+            font-family: 'Noto Sans TC', sans-serif; 
+            color: var(--text-main);
+            scroll-behavior: smooth;
+            background-color: var(--warm-beige); 
+            margin: 0; padding: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-blur: 20px;
+            border: 2px solid rgba(255, 255, 255, 0.6);
+            border-radius: 2rem;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.06);
+        }
+
+        /* 統一標題字型樣式 */
+        h1, h2, h3 { font-family: 'Noto Sans TC', sans-serif; }
+        
+        /* TOP 主視覺 */
+        .new-top-banner {
+            position: relative;
+            width: 100%;
+            height: auto; 
+            display: flex;
+            align-items: flex-end; 
+            justify-content: center;
+            overflow: hidden;
+        }
+        @media (min-width: 768px) {
+            .new-top-banner { height: 62vh; min-height: 480px; }
+        }
+
+        .new-top-banner .banner-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: contain; 
+        }
+        @media (min-width: 768px) {
+            .new-top-banner .banner-img { height: 100%; object-fit: cover; }
+        }
+
+        /* 跑馬燈 */
+        .marquee-box {
+            position: absolute;
+            bottom: 0; left: 0; width: 100%;
+            background-color: rgba(255, 255, 255, 0.9);
+            backdrop-blur: 8px;
+            padding: 10px 0;
+            overflow: hidden;
+            z-index: 20;
+            border-top: 1px solid rgba(150, 75, 0, 0.1);
+        }
+        .marquee-content {
+            display: flex;
+            width: max-content;
+            animation: marquee-seamless 45s linear infinite;
+        }
+        .marquee-text-block { display: flex; white-space: nowrap; }
+        .marquee-text {
+            padding-right: 150px;
+            white-space: nowrap;
+            color: var(--earth-brown);
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+        @media (min-width: 768px) { .marquee-text { font-size: 1.45rem; } }
+        @keyframes marquee-seamless {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* 導覽圓圈 */
+        .nav-circle {
+            width: 105px; height: 105px;
+            border-radius: 50%;
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            border: 3px solid #f2f2f2;
+            flex-shrink: 0;
+        }
+        @media (min-width: 768px) { .nav-circle { width: 195px; height: 195px; border-width: 6px; } }
+        .nav-circle.active {
+            background: var(--primary-green);
+            color: white !important;
+            transform: scale(1.08);
+            border-color: var(--primary-green);
+        }
+        .nav-circle span { font-size: 0.9rem; font-weight: 500; text-align: center; line-height: 1.2; }
+        @media (min-width: 768px) { .nav-circle span { font-size: 1.45rem; } }
+
+        .manga-card {
+            background: white; padding: 12px; border-radius: 1.5rem;
+            box-shadow: 0 15px 45px rgba(0,0,0,0.07);
+            border: 1px solid #f2f2f2; margin-bottom: 2.5rem;
+        }
+
+        .floating-home {
+            position: fixed; bottom: 25px; right: 20px; width: 65px; height: 65px;
+            background: var(--earth-brown); color: white; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.25); z-index: 100;
+        }
+
+        /* 表單樣式 */
+        .form-input {
+            width: 100%; padding: 14px; border: 1px solid #e2e8f0; border-radius: 12px;
+            margin-top: 4px; font-size: 1rem; background: #fff;
+            transition: border-color 0.2s;
+        }
+        .form-input:focus { border-color: var(--primary-green); outline: none; box-shadow: 0 0 0 3px rgba(45, 76, 30, 0.1); }
+        .form-label { font-weight: 500; color: #4a5568; font-size: 0.9rem; }
+        .form-label span { color: #e53e3e; }
+
+        /* 完成訊息樣式 */
+        #success-state {
+            display: none;
+            padding: 4rem 1.5rem;
+            text-align: center;
+            background: white;
+            border-radius: 1.5rem;
+            animation: fadeIn 0.4s ease-out;
+            min-height: 500px;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+        .fade-in { animation: fadeInUp 0.8s ease-out forwards; }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <a href="javascript:void(0)" onclick="goHomeFocus()" class="floating-home hover:scale-110 active:scale-95 transition-transform shadow-2xl">
+        <i class="fa-solid fa-house"></i>
+    </a>
+
+    <!-- Sticky Nav -->
+    <nav id="top-nav" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md px-4 py-3 md:px-10 md:py-4 flex justify-between items-center border-b border-stone-100 shadow-xl">
+        <div class="flex items-center">
+            <a href="javascript:void(0)" onclick="goHomeFocus()" class="flex items-center">
+                <img src="https://i.postimg.cc/5NJmcN7t/yong-ling-zhilogo-heng-02-png.webp" alt="湧健康 Logo" class="h-10 md:h-16 w-auto object-contain">
+            </a>
+        </div>
+        <div class="flex gap-4">
+            <!-- 聯繫諮詢放大字體，取消粗體 -->
+            <a href="#contact" class="bg-[var(--primary-green)] text-white px-8 py-2 md:px-12 md:py-3 rounded-full text-xl md:text-3xl font-normal shadow-lg hover:brightness-110 transition">聯繫諮詢</a>
+        </div>
+    </nav>
+
+    <!-- TOP 主視覺 -->
+    <section class="new-top-banner">
+        <img src="https://i.postimg.cc/Pr0rLBmn/yi-sheng-jun-zhu-shi-jue-051001.png" class="banner-img" alt="湧健康 靈芝蟲草益生菌">
+        
+        <div id="marquee-anchor" class="marquee-box">
+            <div class="marquee-content">
+                <div class="marquee-text-block">
+                    <span class="marquee-text">🌸 一份給媽媽的心意，一份全家人的健康守護</span>
+                    <span class="marquee-text">🌸 一份給媽媽的心意，一份全家人的健康守護</span>
+                </div>
+                <div class="marquee-text-block">
+                    <span class="marquee-text">🌸 一份給媽媽的心意，一份全家人的健康守護</span>
+                    <span class="marquee-text">🌸 一份給媽媽的心意，一份全家人的健康守護</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 導覽區 -->
+    <section id="interactive-content" class="relative z-20 container mx-auto px-4 md:px-10 py-8 md:py-16">
+        <div class="flex justify-center gap-4 md:gap-24 flex-nowrap overflow-x-hidden mb-12">
+            <div onclick="switchSection('comic')" id="circle-comic" class="nav-circle active text-stone-700">
+                <i class="fa-solid fa-face-smile text-2xl md:text-5xl mb-2"></i>
+                <span>健康漫畫</span>
+            </div>
+            <div onclick="switchSection('video')" id="circle-video" class="nav-circle text-stone-700">
+                <i class="fa-solid fa-circle-play text-2xl md:text-5xl mb-2"></i>
+                <span>影音資訊</span>
+            </div>
+            <div onclick="switchSection('summary')" id="circle-summary" class="nav-circle text-stone-700">
+                <i class="fa-solid fa-book-open text-2xl md:text-5xl mb-2"></i>
+                <span>產品知識</span>
+            </div>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-2">
+            <div id="display-comic" class="display-content fade-in">
+                <div class="flex flex-col items-center max-w-2xl mx-auto">
+                    <div class="w-full manga-card"><img src="https://i.postimg.cc/C1VyTTcg/03-man-hua01-靈-zhi-chong-cao-yi-sheng-jun-1280.jpg" class="w-full h-auto rounded-lg"></div>
+                    <div class="w-full manga-card"><img src="https://i.postimg.cc/zXPnGT9q/05-EDM-ling-zhi-chong-cao-yi-sheng-jun-04.png" class="w-full h-auto rounded-lg"></div>
+                    <div id="video-anchor" class="py-8"></div>
+                    <div class="w-full glass-panel p-6 md:p-10 text-center shadow-xl border-4 border-white mb-10">
+                        <h2 class="text-3xl font-bold text-stone-900 mb-8">健康資訊短影音</h2>
+                        <div class="aspect-video bg-black rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+                            <iframe class="w-full h-full" src="https://www.youtube.com/embed/0w0Oo2IfdQA?rel=0" frameborder="0" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="display-summary" class="display-content hidden fade-in space-y-8">
+                <div class="glass-panel p-4 overflow-hidden shadow-2xl"><img src="https://i.postimg.cc/2S23SGsD/02-zi-xun-tu-biao-01-ling-zhi-chong-cao-yi-sheng-jun-1.png" class="w-full h-auto rounded-2xl"></div>
+                <div class="glass-panel p-4 overflow-hidden shadow-2xl"><img src="https://i.postimg.cc/Gmq9mKW1/02-zi-xun-tu-biao-02-ling-zhi-chong-cao-yi-sheng-jun-1.png" class="w-full h-auto rounded-2xl"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 聯繫我們 / 活動組合區 -->
+    <section id="contact" class="py-16 bg-white/50 border-t border-stone-200">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+                
+                <!-- 左側：標題與組合圖 -->
+                <div class="space-y-8">
+                    <div class="glass-panel overflow-hidden shadow-xl border-t-8 border-t-[var(--accent-orange)]">
+                        <!-- 修正 2：標題改為粗體(font-bold)，對齊影音區字型 -->
+                        <h3 class="text-3xl md:text-5xl font-bold text-center py-10 md:py-14 text-stone-800 tracking-tight">歡迎聯繫與諮詢</h3>
+                        <div class="w-full">
+                            <img src="https://i.postimg.cc/s2Dmgjdx/ct-image-02.png" alt="活動組合" class="w-full h-auto block">
+                        </div>
+                    </div>
+
+                    <!-- 公司基本聯絡資訊 -->
+                    <div class="p-8 space-y-6 bg-stone-50 rounded-[2.5rem] border border-stone-100 shadow-inner relative overflow-hidden">
+                        <div class="flex items-center gap-4 mb-2">
+                            <img src="https://i.postimg.cc/5NJmcN7t/yong-ling-zhilogo-heng-02-png.webp" alt="Logo" class="h-10 opacity-80">
+                            <h3 class="text-xl font-bold text-stone-800">田美生技股份有限公司</h3>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pb-20 sm:pb-0">
+                            <div class="flex items-start"><i class="fa-solid fa-phone mt-1 mr-3 text-stone-400"></i><div><div class="text-xs text-stone-400 uppercase font-bold mb-1">諮詢專線</div><div class="font-bold text-lg">0800-035-313</div></div></div>
+                            <div class="flex items-start"><i class="fa-solid fa-id-card mt-1 mr-3 text-stone-400"></i><div><div class="text-xs text-stone-400 uppercase font-bold mb-1">統一編號</div><div class="font-bold text-lg">82775403</div></div></div>
+                            <div class="flex items-start col-span-1 sm:col-span-2"><i class="fa-solid fa-location-dot mt-1 mr-3 text-stone-400"></i><div><div class="text-xs text-stone-400 uppercase font-bold mb-1">總部地址</div><div class="font-normal text-sm">新竹市東區建中一路 25 號 11 樓之 2</div></div></div>
+                            <div class="flex items-start col-span-1 sm:col-span-2"><i class="fa-solid fa-envelope mt-1 mr-3 text-stone-400"></i><div><div class="text-xs text-stone-400 uppercase font-bold mb-1">電子信箱</div><div class="font-normal text-sm">service@ogift.com.tw</div></div></div>
+                        </div>
+                        <!-- 商城連結圖示保持中間偏右 -->
+                        <div class="absolute bottom-6 right-[20%] sm:bottom-10 sm:right-[25%]">
+                            <a href="https://ogift.com.tw/" target="_blank" class="flex flex-col items-center group transition-transform hover:scale-110">
+                                <div class="w-16 h-16 bg-[var(--accent-orange)] text-white rounded-2xl flex items-center justify-center shadow-xl group-hover:brightness-110 mb-2"><i class="fa-solid fa-store text-3xl"></i></div>
+                                <span class="text-xs font-bold text-[var(--accent-orange)] bg-white/90 px-3 py-1 rounded-full shadow-sm">湧健康商城</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 右側：聯絡表單區塊 -->
+                <div class="glass-panel p-8 md:p-12 shadow-2xl relative overflow-hidden min-h-[600px] flex flex-col">
+                    <div id="contact-form-container">
+                        <h3 class="text-2xl font-bold text-stone-800 mb-8">歡迎使用以下管道聯繫我們！</h3>
+                        <form id="consult-form" onsubmit="submitForm(event)" class="space-y-4 mb-10 border-b border-stone-100 pb-10">
+                            <input type="hidden" name="access_key" value="cdc059f9-31ee-4da6-840c-2db96ac3ca9d">
+                            <input type="hidden" name="from_name" value="湧健康行銷網頁">
+                            
+                            <div><label class="form-label">姓名 <span>*</span></label><input type="text" name="name" id="user-name" class="form-input" placeholder="請輸入您的姓名" required></div>
+                            <div><label class="form-label">電子郵件 <span>*</span></label><input type="email" name="email" id="user-email" class="form-input" placeholder="example@mail.com" required></div>
+                            <div><label class="form-label">主旨 <span>*</span></label><input type="text" name="subject" id="user-subject" class="form-input" placeholder="產品諮詢、大宗採購等" required></div>
+                            <div><label class="form-label">諮詢內容 <span>*</span></label><textarea name="message" id="user-content" class="form-input h-32" placeholder="請描述您的問題或需求" required></textarea></div>
+                            <button type="submit" id="submit-btn" class="w-full bg-[#5d4037] text-white py-4 rounded-xl font-bold text-lg hover:brightness-110 transition shadow-lg flex items-center justify-center"><span>送出諮詢內容</span></button>
+                        </form>
+                    </div>
+
+                    <!-- 原處顯示的完成訊息 -->
+                    <div id="success-state" style="display: none;">
+                        <div class="w-24 h-24 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-8 shadow-inner"><i class="fa-solid fa-check text-5xl"></i></div>
+                        <h4 class="text-3xl font-bold text-stone-800 mb-4 tracking-tight">送出完成</h4>
+                        <p class="text-stone-600 mb-8 leading-relaxed text-lg">感謝您的聯繫！我們已收到您的資訊，<br>專員將盡快回覆至您的電子信箱。</p>
+                        <!-- 修正 1：按鈕文字改為 "返回表單 請按我" -->
+                        <button onclick="resetForm()" class="px-8 py-2 border-2 border-stone-200 rounded-full text-stone-400 hover:bg-stone-50 transition text-sm">返回表單 請按我</button>
+                    </div>
+
+                    <!-- QR Code -->
+                    <div class="text-center pt-8 mt-auto">
+                        <a href="https://lin.ee/zsCFEWH" target="_blank" class="inline-block p-4 bg-white rounded-3xl shadow-xl border-4 border-[var(--line-green)] mb-6 hover:scale-105 transition-transform">
+                             <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://lin.ee/zsCFEWH" alt="官方 LINE 好友" class="w-48 h-48 rounded-xl mx-auto block">
+                        </a>
+                        <h4 class="font-bold text-stone-800 mb-3 text-xl tracking-tight">掃描或點擊即可加入好友</h4>
+                        <p class="text-sm text-stone-500 max-w-sm mx-auto">請使用 LINE 掃描此行動條碼，或<a href="https://lin.ee/zsCFEWH" target="_blank" class="text-[var(--line-green)] font-bold underline ml-1">點擊此處</a>直接加入官方帳號。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-16 bg-[#1a240d] text-stone-400 text-center border-t-8 border-[#2d4c1e]">
+        <div class="container mx-auto px-6">
+            <div class="text-white font-bold text-2xl mb-4 tracking-[0.2em]">OGIFT 湧健康</div>
+            <p class="text-sm opacity-60 mb-6 font-medium">田美生技股份有限公司 | 統編 82775403</p>
+            <div class="text-[11px] opacity-40 max-w-2xl mx-auto leading-relaxed px-4">© 2026 OGIFT AMITOS INC. All Rights Reserved. 本網頁內容由田美生技維護管理。<br>總部地址：新竹市東區建中一路 25 號 11 樓之 2</div>
+        </div>
+    </footer>
+
+    <script>
+        async function submitForm(e) {
+            e.preventDefault(); 
+            const btn = document.getElementById('submit-btn');
+            const btnText = btn.querySelector('span');
+            btn.disabled = true; btnText.innerText = "正在送出...";
+
+            const formData = new FormData(document.getElementById('consult-form'));
+            const object = Object.fromEntries(formData);
+            const json = JSON.stringify(object);
+
+            try {
+                const response = await fetch('https://api.web3forms.com/submit', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                    body: json
+                });
+                
+                if (response.status === 200) {
+                    document.getElementById('contact-form-container').style.display = 'none';
+                    document.getElementById('success-state').style.display = 'flex';
+                } else {
+                    alert("發送失敗，請直接洽詢 LINE 客服。");
+                }
+            } catch (error) {
+                alert("發送失敗，請檢查網路連線。");
+            } finally {
+                btn.disabled = false; btnText.innerText = "送出諮詢內容";
+            }
+        }
+
+        function resetForm() {
+            document.getElementById('success-state').style.display = 'none';
+            document.getElementById('contact-form-container').style.display = 'block';
+            document.getElementById('consult-form').reset();
+        }
+
+        function goHomeFocus() {
+            const marquee = document.getElementById('marquee-anchor');
+            const nav = document.getElementById('top-nav');
+            if(marquee && nav) {
+                const navHeight = nav.offsetHeight;
+                const targetPos = marquee.getBoundingClientRect().top + window.pageYOffset - navHeight;
+                window.scrollTo({ top: targetPos, behavior: 'smooth' });
+            }
+        }
+
+        function switchSection(id) {
+            if(id === 'video') {
+                document.querySelectorAll('.display-content').forEach(el => el.classList.add('hidden'));
+                document.getElementById('display-comic').classList.remove('hidden');
+                document.querySelectorAll('.nav-circle').forEach(el => el.classList.remove('active'));
+                document.getElementById('circle-video').classList.add('active');
+                requestAnimationFrame(() => {
+                    const videoTarget = document.getElementById('video-anchor');
+                    const nav = document.getElementById('top-nav');
+                    window.scrollTo({ top: videoTarget.getBoundingClientRect().top + window.pageYOffset - (nav.offsetHeight + 20), behavior: 'smooth' });
+                });
+                return;
+            }
+            document.querySelectorAll('.display-content').forEach(el => el.classList.add('hidden'));
+            document.getElementById('display-' + (id === 'comic' ? 'comic' : 'summary')).classList.remove('hidden');
+            document.querySelectorAll('.nav-circle').forEach(el => el.classList.remove('active'));
+            document.getElementById('circle-' + id).classList.add('active');
+            document.getElementById('interactive-content').scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
